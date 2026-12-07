@@ -346,6 +346,58 @@ h3 {
   border: 1px solid #63556e;
 }
 
+.project-iguacu {
+  background: linear-gradient(125deg, #37251f, var(--surface) 68%);
+  border-color: #795646;
+}
+
+.project-iguacu .project-copy {
+  justify-content: center;
+}
+
+.project-iguacu .tech-list {
+  margin-top: 0;
+}
+
+.project-iguacu .primary {
+  margin-top: 1.25rem;
+  background: #ffc08f;
+  color: #2b170d;
+}
+
+.project-iguacu .primary:hover {
+  background: #ffdbba;
+}
+
+.project-iguacu .project-visual img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border-color: #795646;
+}
+
+.iguacu-features {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.4rem 1.75rem;
+  margin: 0;
+  padding: 1.5rem clamp(1.35rem, 4vw, 3.1rem) clamp(1.35rem, 4vw, 2.25rem);
+  border-top: 1px solid #795646;
+  list-style: none;
+}
+
+.iguacu-features h4 {
+  margin: 0 0 .25rem;
+  color: #ffcda7;
+  font: 700 1.1rem/1.3 var(--font-heading);
+}
+
+.iguacu-features p {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
 .project-status {
   align-self: flex-start;
   margin-bottom: .7rem;
